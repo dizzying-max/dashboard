@@ -1,0 +1,55 @@
+.sidebar{
+  width:280px;
+  background:#fff;
+  padding:30px;
+  border-right:1px solid #e5e7eb;
+}
+
+.profile{
+  display:flex;
+  gap:15px;
+  align-items:center;
+  margin-bottom:40px;
+}
+
+.avatar{
+  width:60px;
+  height:60px;
+  border-radius:50%;
+  background:#f4dba4;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-weight:bold;
+  font-size:24px;
+}
+
+.profile p{
+  color:#888;
+}
+
+.menu{
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+}
+
+.menu button{
+  border:none;
+  background:#f3f4f6;
+  padding:16px;
+  border-radius:14px;
+  cursor:pointer;
+  font-size:16px;
+  text-align:left;
+  transition:0.2s;
+}
+
+.menu button:hover{
+  background:#e5e7eb;
+}
+
+.menu-button--active{
+  background:#e5e7eb;
+  font-weight:bold;
+}

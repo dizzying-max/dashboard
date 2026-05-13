@@ -1,0 +1,59 @@
+.petal-chart{
+  margin-top:20px;
+}
+
+.petal-chart__hint{
+  margin-top:8px;
+}
+
+.petal-chart__layout{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:28px;
+  margin-top:16px;
+}
+
+.petal-chart__svg{
+  width:min(100%, 340px);
+  height:auto;
+  flex-shrink:0;
+}
+
+.petal-chart__ring{
+  fill:none;
+  stroke:#e8eaef;
+  stroke-width:1;
+}
+
+.petal-chart__grade{
+  font-size:clamp(14px, 4vw, 20px);
+  font-weight:bold;
+  fill:#1f2937;
+  paint-order:stroke fill;
+  stroke:rgba(255,255,255,0.9);
+  stroke-width:3px;
+  pointer-events:none;
+}
+
+.petal-chart__legend{
+  list-style:none;
+  flex:1;
+  min-width:200px;
+}
+
+.petal-chart__legend li{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  margin-bottom:12px;
+  font-size:15px;
+  color:#374151;
+}
+
+.petal-chart__dot{
+  width:12px;
+  height:12px;
+  border-radius:50%;
+  flex-shrink:0;
+}
